@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button {
+            background-color:aqua;
+            text-align: center;
+            font-size: 30px;
+            padding: 40px;
+            font-family:
+            "Lucida Sans", "Lucida Sans Grande", "Lucida Sans Regular", "Lucida Sans"
+
+
+
+
+        }
+
+
+
+    </style>
+</head>
+<body>
+
+    <h1>BPM Tapper</h1>
+    <button>Click Here for BPM</button>
+    <a href="index.html"><button>Home</button></a>
+  
+  
+  <script>
+   // function addTen(startingValue) {
+    //    alert(startingValue + 10);
+    //}
+
+    //addTen(0);
+    //addTen(-30);
+    //addTen(1000);
+
+    // Step 1: search and grab the element you want to change
+    let button = document.querySelector("button");
+    button.addEventListener("click", getBPM);
+
+    let clicks = [];
+
+    function getBPM(){
+
+       const timeRightNow = Date.now();
+       clicks.push(timeRightNow) 
+
+       if (clicks.length >=10) {
+            let totalInterval = 0;
+
+            for (let i = 1; i < clicks.length; i++) {
+                totalInterval += clicks[i] - clicks[i -1];
+        }
+            const averageInterval = totalInterval / (clicks.length - 1);
+            const bpm = convert(averageInterval);
+            console.log("Total Interval: " + totalInterval);
+            alert("The BPM is: " + Math.round(bpm));
+            clicks = [];
+        // calculate the bpm
+        }   else{
+            console.log ("There's not enough clicks yet to calculate.");
+        }
+       }
+
+       //Takes in averageInterval and converts to BPM
+       function convert(time) {
+        return 60 / (time / 1000);
+       }
+    
+
+
+
+
+
+
+
+
+
+  </script> 
+ 
+
+
+
+</body>
+</html>

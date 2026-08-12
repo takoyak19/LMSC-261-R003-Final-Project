@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      
+
+      #cowbell {
+        width: 300px;
+
+      }
+
+      #snare {
+        width: 300px;
+      }
+
+
+      #kick {
+        width: 300px;
+      }
+
+      #hihat {
+        width: 300px
+      }
+
+      #ride {
+        width: 300px
+      }
+
+      #crash {
+        width: 300px;
+      }
+
+      #tambourine {
+        width: 300px
+      }
+
+
+
+
+
+    </style>
+</head>
+<body>
+  
+  <h1>Drumset</h1>
+  <a href="index.html"><button>Home</button></a>
+  <img id="cowbell" src="assets/cowbell.jpg" alt="grey cowbell with drumstick" /> 
+  <img id="snare" src="assets/snare.png" alt="orange snare"/>
+  <img id="kick" src="assets/kick.png" alt="peral kick">
+  <img id="hihat" src="assets/hihat.png" alt="hihat">
+  <img id="ride" src="assets/ride.png" alt="ride">
+  <img id="crash" src="assets/crash.png" alt="crash">
+  <img id="tambourine" src="assets/tambourine.png" alt="tambourine">
+
+
+  
+
+  
+
+
+  <script>
+
+    let cowbell = document.querySelector("#cowbell");
+    cowbell.addEventListener("click", playCowbell);
+
+    function playCowbell() {
+        let cowbellSound = new Audio("assets/cowbellSound.wav"); 
+        cowbellSound.play();
+
+
+    }
+
+    let snare = document.querySelector("#snare");
+    snare.addEventListener("click", playSnare);
+
+    function playSnare() {
+        let snareSound = new Audio("assets/snare.wav"); 
+        snareSound.play();
+
+
+    }
+
+    let kick = document.querySelector("#kick");
+    kick.addEventListener("click", playKick);
+
+    function playKick() {
+        let kickSound = new Audio("assets/kick.wav"); 
+        kickSound.play();
+
+
+    }
+
+    let hihat = document.querySelector("#hihat");
+    hihat.addEventListener("click", playHihat);
+
+    function playHihat() {
+        let hihatSound = new Audio("assets/hihat.wav"); 
+        hihatSound.play();
+
+
+    }
+
+
+    let ride = document.querySelector("#ride");
+    ride.addEventListener("click", playRide);
+
+    function playRide() {
+        let rideSound = new Audio("assets/ride.wav"); 
+        rideSound.play();
+    
+    }
+
+
+    let crash = document.querySelector("#crash");
+    crash.addEventListener("click", playCrash);
+
+    function playCrash() {
+        let crashSound = new Audio("assets/crash.wav"); 
+        crashSound.play();
+    
+    }
+
+
+    let tambourine = document.querySelector("#tambourine");
+    tambourine.addEventListener("click", playTambourine);
+
+    function playTambourine() {
+        let tambourineSound = new Audio("assets/tambourine.wav"); 
+        tambourineSound.play();
+    
+    }
+
+
+    
+
+
+
+    
+
+
+
+
+  </script>  
+
+
+
+</body>
+</html>
